@@ -11,6 +11,7 @@
 </p>
 
 <p align="center">
+  <img alt="Version V3.2" src="https://img.shields.io/badge/Version-V3.2-0a66c2?style=for-the-badge">
   <a href="../../releases"><img alt="Download Releases" src="https://img.shields.io/badge/Download-Releases-2ea44f?style=for-the-badge"></a>
   <a href="http://www.lwj.co.jp/software/stepgeomchecker.html"><img alt="Official Website" src="https://img.shields.io/badge/Website-StepGeomChecker-0a66c2?style=for-the-badge"></a>
   <a href="#license--ライセンス"><img alt="License" src="https://img.shields.io/badge/License-Free%20Software-6f42c1?style=for-the-badge"></a>
@@ -57,6 +58,20 @@ If you are looking for a **free STEP viewer for Windows** with **section view**,
 - Use preset views such as **front / right / top / isometric**
 - Toggle **wireframe / shaded** display and control transparency
 - Export selected parts, subassemblies, or full models to **STEP / IGES / STL**
+
+### V3.2 Update
+
+StepGeomChecker V3.2 expands the viewer and measurement workflow into an assembly and work-instruction environment:
+
+- A redesigned ribbon-based CAD workspace with separate Home, View, Bounds, Inspect/Measure, Assembly, Steps, and Export tasks
+- Multi-model assembly editing for STEP / IGES / STL data, including add/delete, fixed/floating state, mouse translation, and rotation
+- Mate constraints for coincident, parallel, perpendicular, concentric, distance, and angle relationships
+- Save and reopen complete assemblies as **`.sgcassy`** files, including model transforms, visibility, fixed state, mates, measurements, steps, annotations, comments, and thumbnails
+- Assembly instruction pages with a scrollable timeline, intermediate insertion, thumbnail updates, comments, and annotations such as text, arrows, assembly arrows, bent arrows, and circles
+- Monochrome line-art capture with hidden-line suppression when CAD curves are available, plus assembly-instruction HTML and line-art SVG export
+- Rectangular and cylindrical bounding boxes, including cylinder-axis selection
+- DirectX drawing-device selection: Automatic, GPU (Hardware), or CPU (WARP)
+- Japanese / English interface and bundled manuals, plus Windows file association for `.sgcassy`
 
 ### V2.2.0 Update
 
@@ -116,6 +131,20 @@ Hole checking in V2.2.0 is for **STEP / IGES only**. STL, threaded holes, tapped
 - **正面 / 右 / 上 / アイソメ** などの視点へ切替可能
 - **ワイヤー / シェーディング** 表示切替と透明度調整に対応
 - 選択部品、サブアセンブリ、全体モデルを **STEP / IGES / STL** へ出力可能
+
+### V3.2 更新内容
+
+StepGeomChecker V3.2 では、従来の表示・計測機能に加えて、アッセンブル編集と組立手順書作成のワークフローを強化しました。
+
+- Home、表示、境界BOX、検査・計測、アッセンブル、組立手順、出力に分かれたリボン型CAD画面
+- STEP / IGES / STL の複数モデル追加・削除、固定／フロート、マウス移動・回転によるアッセンブル編集
+- 一致、平行、垂直、同心円、距離、角度の合致拘束
+- モデル変換、表示、固定状態、合致、計測、手順、注釈、コメント、サムネイルを **`.sgcassy`** に保存・再読込
+- 横スクロール対応タイムライン、途中工程への差込、サムネイル更新、コメント、文字・矢印・組付矢印・曲げ矢印・丸囲み注釈による組立手順ページ作成
+- CAD曲線を利用できる場合の隠線抑制付きモノクロ線画CAP、組立手順HTML、線画SVG出力
+- 四角境界BOXと、軸選択に対応した円柱境界BOX
+- DirectX描画デバイスを自動、GPU（Hardware）、CPU（WARP）から選択可能
+- 日本語／英語UIと同梱マニュアル、`.sgcassy` のWindowsファイル関連付け
 
 ### V2.2.0 更新内容
 
@@ -181,8 +210,14 @@ V2.2.0 の穴チェックは **STEP / IGES 専用** です。STL、ネジ穴 / �
 | HTML report | Export measurement and weight results to HTML | 計測結果・重量情報を HTML 出力 |
 | Weight setup | Set weights for parts and subassemblies | 部品・サブアセンブリ重量を設定 |
 | Assembly tree | Browse parts and subassemblies with linked highlight | ツリーから部品・サブアセンブリを確認しハイライト連動 |
+| Assembly editing | Add, delete, move, rotate, fix, and float multiple models | 複数モデルの追加・削除・移動・回転・固定／フロートを編集 |
+| Mate constraints | Apply coincident, parallel, perpendicular, concentric, distance, and angle mates | 一致・平行・垂直・同心円・距離・角度の合致拘束 |
+| Assembly files | Save and reopen complete assembly state as `.sgcassy` | アッセンブル状態を `.sgcassy` で保存・再読込 |
+| Assembly instructions | Create step pages, annotations, line-art captures, and HTML instructions | 手順ページ、注釈、線画CAP、組立手順HTMLを作成 |
+| Bounding boxes | Show rectangular or axis-aligned cylindrical bounds | 四角または軸指定の円柱境界BOXを表示 |
 | Isolation | Isolate selected parts or subassemblies | 選択部品・サブアセンブリを単独表示 |
 | View control | Switch projection, view direction, shading, and transparency | 投影方式、視点、表示方式、透明度を切替 |
+| DirectX device mode | Select Automatic, GPU (Hardware), or CPU (WARP) drawing | 自動・GPU・CPU（WARP）の描画デバイスを選択 |
 | Export | Export full model or selected geometry to STEP / IGES / STL | 全体または選択形状を STEP / IGES / STL へ出力 |
 
 ---
@@ -193,13 +228,16 @@ V2.2.0 の穴チェックは **STEP / IGES 専用** です。STL、ネジ穴 / �
 - STEP (.step / .stp)
 - IGES (.igs / .iges)
 - STL (.stl)
+- StepGeomChecker Assembly (.sgcassy)
 
 ### Output / 出力
 - STEP
 - IGES
 - STL
+- StepGeomChecker Assembly (.sgcassy)
 - CSV
 - HTML
+- SVG
 
 ### Hole Checking / 穴チェック
 
