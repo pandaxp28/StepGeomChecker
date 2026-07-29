@@ -13,6 +13,7 @@
 <p align="center">
   <img alt="Version V3.2" src="https://img.shields.io/badge/Version-V3.2-0a66c2?style=for-the-badge">
   <a href="../../releases"><img alt="Download Releases" src="https://img.shields.io/badge/Download-Releases-2ea44f?style=for-the-badge"></a>
+  <a href="https://pandaxp28.github.io/StepGeomChecker/"><img alt="User Manual" src="https://img.shields.io/badge/Manual-JA%20%2F%20EN-f59e0b?style=for-the-badge"></a>
   <a href="http://www.lwj.co.jp/software/stepgeomchecker.html"><img alt="Official Website" src="https://img.shields.io/badge/Website-StepGeomChecker-0a66c2?style=for-the-badge"></a>
   <a href="#license--ライセンス"><img alt="License" src="https://img.shields.io/badge/License-Free%20Software-6f42c1?style=for-the-badge"></a>
 </p>
@@ -173,6 +174,9 @@ V2.2.0 の穴チェックは **STEP / IGES 専用** です。STL、ネジ穴 / �
 - **Download / ダウンロード**  
   [Go to Releases](../../releases)
 
+- **User Manual / マニュアル**<br>
+  [日本語](https://pandaxp28.github.io/StepGeomChecker/manual/UserManual.html) / [English](https://pandaxp28.github.io/StepGeomChecker/manual/UserManual.en.html)
+
 - **Official Website / 公式ページ**  
   [LWJ - StepGeomChecker](http://www.lwj.co.jp/software/stepgeomchecker.html)
 
@@ -258,6 +262,11 @@ Please download the latest version from the **Releases** page.
 最新版は **Releases** ページからダウンロードしてください。
 
 **[Download from Releases / Releases からダウンロード](../../releases)**
+
+The V3.2 user manual is available online in Japanese and English.<br>
+V3.2 マニュアルは日本語・英語でオンライン閲覧できます。
+
+**[日本語マニュアル](https://pandaxp28.github.io/StepGeomChecker/manual/UserManual.html) / [English User Manual](https://pandaxp28.github.io/StepGeomChecker/manual/UserManual.en.html)**
 
 ---
 
