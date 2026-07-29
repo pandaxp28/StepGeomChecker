@@ -70,6 +70,7 @@ StepGeomChecker V3.2 expands the viewer and measurement workflow into an assembl
 - Assembly instruction pages with a scrollable timeline, intermediate insertion, thumbnail updates, comments, and annotations such as text, arrows, assembly arrows, bent arrows, and circles
 - Monochrome line-art capture with hidden-line suppression when CAD curves are available, plus assembly-instruction HTML and line-art SVG export
 - Rectangular and cylindrical bounding boxes, including cylinder-axis selection
+- Mesh-based STL measurement for cylinder diameter, inner diameter, center-to-center distance, and circle-center-to-planar-face distance, with expanded coaxial and coplanar highlights
 - DirectX drawing-device selection: Automatic, GPU (Hardware), or CPU (WARP)
 - Japanese / English interface and bundled manuals, plus Windows file association for `.sgcassy`
 
@@ -143,6 +144,7 @@ StepGeomChecker V3.2 では、従来の表示・計測機能に加えて、ア�
 - 横スクロール対応タイムライン、途中工程への差込、サムネイル更新、コメント、文字・矢印・組付矢印・曲げ矢印・丸囲み注釈による組立手順ページ作成
 - CAD曲線を利用できる場合の隠線抑制付きモノクロ線画CAP、組立手順HTML、線画SVG出力
 - 四角境界BOXと、軸選択に対応した円柱境界BOX
+- STLのメッシュ形状を使った円筒径、内径、中心間距離、円中心から平面までの距離計測と、同軸面・同一平面の一括ハイライト
 - DirectX描画デバイスを自動、GPU（Hardware）、CPU（WARP）から選択可能
 - 日本語／英語UIと同梱マニュアル、`.sgcassy` のWindowsファイル関連付け
 
@@ -205,6 +207,7 @@ V2.2.0 の穴チェックは **STEP / IGES 専用** です。STL、ネジ穴 / �
 | Hole filtering | Filter by hole type, diameter, through / blind / unknown status, counterbore dimensions, and countersink dimensions | 穴種別、径、貫通 / 止まり / Unknown、座グリ寸法、皿穴寸法で絞り込み |
 | Hole result management | Compare expected and detected counts, review individual holes, link results with 3D view, and export CSV | 期待件数比較、個別穴一覧、3D連動、CSV出力に対応 |
 | Measurement tools | Measure distance, diameter, radius, perimeter, area, and edge length | 距離、径、R、外周、面積、エッジ長さを計測 |
+| STL measurement | Approximate diameter, inner diameter, center distance, and circle-center-to-plane distance from mesh geometry | メッシュ形状から直径、内径、中心間距離、円中心・平面間距離を近似計測 |
 | Measurement workflow | Use hover preview, edge-priority selection, memos, and highlight recall | ホバー表示、優先選択、メモ、再ハイライトに対応 |
 | Session save | Auto-save and restore measurements with JSON | 計測内容を JSON で自動保存・復元 |
 | HTML report | Export measurement and weight results to HTML | 計測結果・重量情報を HTML 出力 |
@@ -274,6 +277,9 @@ The product page is also available on the company website.
 
 - Hole checking in V2.2.0 supports **STEP / IGES only**. STL, threaded holes, tapped holes, slots, and oval holes are not supported.  
   V2.2.0 の穴チェックは **STEP / IGES 専用** です。STL、ネジ穴 / タップ穴、長穴 / 楕円穴は対象外です。
+
+- STL measurements are mesh-based approximations, and their accuracy depends on the tessellation quality of the source STL. Use STEP or IGES when exact CAD geometry is required.
+  STL計測はメッシュ形状による近似値で、精度は元STLの分割品質に依存します。正確なCAD形状が必要な場合はSTEPまたはIGESを使用してください。
 
 - Some operations may take time depending on model size and complexity.  
   モデルサイズや複雑さによっては処理に時間がかかる場合があります。
